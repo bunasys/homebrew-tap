@@ -8,8 +8,8 @@ class Nawa < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/bunasys/nawa/releases/download/v0.8.0/nawa-0.8.0-macos-arm64.tar.gz"
-      sha256 "58a4fe0b5c54f02d610f4f4ecb1c4bd0ef4a5a5ccecdaa82938af27273bdc8bc"
+      url "https://github.com/bunasys/nawa/releases/download/v0.9.0/nawa-0.9.0-macos-arm64.tar.gz"
+      sha256 "54376af768e64cee4448a7811d365613afb4bedc9d3d7ecf59353a0766938df2"
     end
   end
 
@@ -17,8 +17,8 @@ class Nawa < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/bunasys/nawa/releases/download/v0.8.0/nawa-0.8.0-linux-amd64.tar.gz"
-      sha256 "0460c75597a5fcdbde652a318d96e99b43abc58ed838036a11037d06e661c886"
+      url "https://github.com/bunasys/nawa/releases/download/v0.9.0/nawa-0.9.0-linux-amd64.tar.gz"
+      sha256 "9f0ef0ff640d9e53faafeb9fbd4294e8756b9c2da8320f2ff3f166f22ce186c7"
     end
   end
 
